@@ -1,0 +1,11 @@
+{
+  "name": "lighting-sizing-formulas",
+  "version": "1.0.0",
+  "description": "Architectural lighting geometry, lumen estimates and wall projection checks",
+  "type": "module",
+  "exports": "./formulas.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
