@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Try three open-source hotel lighting calculations for corridor sconces, room lumens and lobby chandelier drops. Includes input definitions, worked examples and source code.">
+<title>Hotel lighting calculator · Lighting Sizing Formulas</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header><span><svg width="30" height="32" viewBox="0 0 30 32" aria-hidden="true"><path d="M15 0v9M6 10h18l5 12H1zM9 25l-2 5m8-5v7m6-7 2 5" fill="none" stroke="currentColor" stroke-width="2"/></svg> Lighting Sizing Formulas</span><a href="./formulas.js">JS source ↗</a></header>
+<main>
+<div class="intro"><div class="eyebrow">FIELD NOTES &nbsp; / &nbsp; HOSPITALITY</div>
+<h1>Hotel lighting calculator</h1>
+<p>Check a corridor fixture, estimate guest room lumens or size a lobby suspension. Edit a measurement to update the result.</p></div>
+<noscript>Enable JavaScript for live results. Worked examples and source code are available below.</noscript>
+<nav aria-label="Choose a calculation">
+<button aria-pressed="true" data-mode="corridor">Corridor sconce</button>
+<button aria-pressed="false" data-mode="room">Room lumens</button>
+<button aria-pressed="false" data-mode="foyer">Lobby chandelier</button>
+</nav>
+<section class="board">
+<div class="controls">
+<div class="head"><h2 id="title">Wall projection</h2><button id="reset">Reset example</button></div>
+<p id="hint">Measure the lowest leading edge above the finished floor and the outermost point from the finished wall.</p>
+<form id="fields"></form>
+</div>
+<div class="output">
+<div class="eyebrow" id="output-label">ADA §307.2 · PROJECTION SCREEN</div>
+<div role="status" aria-live="polite"><div id="answer"></div><div id="working"></div></div>
+<div id="drawing" aria-hidden="true"></div>
+</div>
+</section>
+<section class="notes">
+<div><h2>How to read the result</h2>
+<p id="notes">At a 60 in leading edge, a 4 in projection is at the limit. Check the scope, exceptions, clear width and vertical clearance separately.</p>
+<a href="https://www.access-board.gov/ada/chapter/ch03/#307-protruding-objects" id="reference">Read ADA §307.2 ↗</a></div>
+<div><h2>Project checklist</h2><p>For a fixture schedule, also record the supply voltage, driver compatibility, mounting details and delivery window.</p>
+<a href="https://www.xiangpailighting.com/hotel-lighting-voltage-ada-compliance-lead-time-estimator/">Xiangpai Lighting hotel project estimator ↗</a></div>
+</section>
+</main>
+<footer><span>Calculations run in your browser.</span><div><a href="./LICENSE">MIT license</a> · <a href="https://github.com/shijie617/lighting-sizing-formulas/blob/717043ddb90d969826b0fb28f95edf35ec255201/formulas.py">Python source ↗</a></div></footer>
+<script type="module" src="./demo.js"></script>
+</body></html>
